@@ -11,6 +11,7 @@ I build complete web products — front end, back end, database, auth, tests and
 
 | Project | What it is | Stack | Proof |
 |---|---|---|---|
+| **[HalalScan](https://github.com/NurAlamRakib/halalscan)** · [Live](https://nuralamrakib.github.io/halalscan/) | Private, transparent halal food checker PWA for Muslims where halal labels are rare. Solo build: barcode scan on-device, offline ingredient paste, clause-aware rulebook. | Vanilla HTML/CSS/JavaScript, html5-qrcode, Open Food Facts API, Service Worker, PWA | **36 Node tests** · 27 rule groups · 15 label languages · installable + offline |
 | **[LaunchPad](https://github.com/NurAlamRakib/launchpad)** · [Live](https://launchpad-7xg.pages.dev) | Student startup & project incubator. I led a 4-member team and built the backend foundation. | React 18, TypeScript, Ant Design, Hono, Cloudflare Pages Functions, D1 | 46 REST operations · 11 tables · **142 automated tests** (30 unit, 92 API, 20 Playwright E2E) |
 | **[QuizSphere](https://github.com/NurAlamRakib/quizsphere)** | Online quiz & self-assessment platform. Team lead; backend architecture & security. | Vue 3, Pinia, Element Plus, Django REST Framework, SimpleJWT, SQLite | 38 REST endpoints · **51 backend tests** · 39-step Playwright E2E |
 | **[NUIST Pickleball Club](https://github.com/NurAlamRakib/Nuist-Pickleball-Club)** · [Live](https://nuist-pickleball-club.pages.dev) | Tournament & league platform for NUIST players, referees and supervisors (team project). | React 19, TypeScript, Vite, Tailwind CSS, Cloudflare Pages Functions, D1, JWT (jose), bcryptjs | Seasonal Elo ratings · challenges · tournament draws · live scoring · SSE · rate limiting |
@@ -30,7 +31,7 @@ I build complete web products — front end, back end, database, auth, tests and
 - **Frontend:** React 18, Vue 3, Vite, Ant Design, Element Plus, Tailwind CSS, Pinia, Axios, ECharts, Recharts
 - **Backend:** Django, Django REST Framework, Hono (Cloudflare Workers), REST APIs, JWT, bcrypt, PBKDF2
 - **Cloud, data & tools:** Cloudflare Pages / Functions / D1, Git, GitHub, GitHub Actions, Wrangler, VS Code, LaTeX, Stata, Excel
-- **AI & testing:** PyTorch, OpenCV, NumPy, Pandas, ONNX, Vitest, Playwright, Django TestCase, OpenAPI 3 / Swagger UI
+- **AI & testing:** PyTorch, OpenCV, NumPy, Pandas, ONNX, Vitest, Playwright, Node test runner, Django TestCase, OpenAPI 3 / Swagger UI
 
 ---
 
